@@ -1,0 +1,97 @@
+.dashboard {
+    padding: 2rem;
+  }
+  
+  /* Upload Section */
+  .uploadCard {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: var(--glass-border);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .uploadTitle {
+    color: white;
+    margin-bottom: 1rem;
+  }
+  
+  .fileUpload {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  .fileInput {
+    display: none;
+  }
+  
+  .fileLabel {
+    padding: 10px 15px;
+    background: var(--primary);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .fileLabel:hover {
+    background: var(--secondary);
+  }
+  
+  /* Filter Section */
+  .filterCard {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: var(--glass-border);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .filterSelect {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.9);
+  }
+  
+  /* Papers List */
+  .paperList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .paperItem {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 1.2rem;
+    transition: all 0.3s;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1),
+                -5px -5px 15px rgba(255, 255, 255, 0.1); /* Neumorphism */
+  }
+  
+  .paperItem:hover {
+    transform: translateY(-5px);
+    box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .viewButton {
+    padding: 8px 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    float: right;
+    transition: all 0.3s;
+  }
+  
+  .viewButton:hover {
+    background: var(--secondary);
+  }

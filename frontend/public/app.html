@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Question Paper Organizer</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Question Paper Organizer</h1>
+    <button id="logout">Logout</button>
+  </header>
+
+  <main>
+    <section class="upload-section">
+      <h2>Upload Paper</h2>
+      <form id="upload-form">
+        <div class="form-group">
+          <label for="subject">Subject:</label>
+          <input type="text" id="subject" required>
+        </div>
+        <div class="form-group">
+          <label for="branch">Branch:</label>
+          <select id="branch" required>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="year">Year:</label>
+          <select id="year" required>
+            <option value="1st Year">1st Year</option>
+            <option value="2nd Year">2nd Year</option>
+            <option value="3rd Year">3rd Year</option>
+            <option value="4th Year">4th Year</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="semester">Semester:</label>
+          <select id="semester" required>
+            <option value="Odd">Odd</option>
+            <option value="Even">Even</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="file">Choose File:</label>
+          <input type="file" id="file" accept=".pdf" required>
+        </div>
+        <button type="submit">Upload</button>
+      </form>
+    </section>
+
+    <section class="filter-section">
+      <h2>Filter Papers</h2>
+      <div class="filter-controls">
+        <select id="filter-branch">
+          <option value="">All Branches</option>
+          <option value="CSE">CSE</option>
+          <option value="ECE">ECE</option>
+          <option value="ME">ME</option>
+          <option value="CE">CE</option>
+        </select>
+        <select id="filter-year">
+          <option value="">All Years</option>
+          <option value="1st Year">1st Year</option>
+          <option value="2nd Year">2nd Year</option>
+          <option value="3rd Year">3rd Year</option>
+          <option value="4th Year">4th Year</option>
+        </select>
+        <select id="filter-semester">
+          <option value="">All Semesters</option>
+          <option value="Odd">Odd</option>
+          <option value="Even">Even</option>
+        </select>
+        <button id="apply-filter">Apply Filter</button>
+      </div>
+    </section>
+
+    <section class="papers-section">
+      <h2>Available Papers</h2>
+      <div id="papers-list" class="papers-list">
+        <!-- Papers will be loaded here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/upload.js"></script>
+  <script src="js/filter.js"></script>
+</body>
+</html>

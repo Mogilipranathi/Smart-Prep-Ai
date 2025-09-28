@@ -1,0 +1,23 @@
+/* answer.css */
+
+.answer-container {
+    width: 100%; /* Full width */
+    padding: 20px; /* Optional: Add some padding */
+    background-color: #f8f9fa; /* Light background for contrast */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  }
+  
+  .answer-header {
+    display: flex;
+    align-items: center;
+  }
+  
+  .answer-header h5 {
+    margin: 0;
+  }
+  
+  .answer-content {
+    margin-top: 10px;
+    white-space: pre-wrap; /* Preserve whitespace and line breaks */
+  }

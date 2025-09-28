@@ -1,0 +1,83 @@
+y
+
+" Discuss the process of handling duplicate values in
+
+organizational data
+
+K3
+
+CO 2
+
+10M
+
+Apply linear regression using the method of least
+squares to the following data and predict the crop
+yield for rain fall of 5 cm. Rain fall(in cms) 10.5
+8.8 13.4 12.5 18.8 10.3 7.0 15.6 16
+
+Paddy yield(quintal per acre) 30.3 46.2 58.8 59.0
+82.4 49.2 31.9 76.0 78.8
+
+KS
+
+CO 3
+
+10M
+
+OR
+
+Explain different types of variables used in
+Regression modeling.
+
+K4
+
+CO 3
+
+10M
+
+Outline major steps of decision tree classification
+with a suitable example.
+
+K4
+
+CO 4
+
+10M
+
+OR
+
+9
+
+What is tree pruning? Illustrate drawback of using
+separate set of tuples to evaluate pruning.
+
+KS
+
+CO 4
+
+10M
+
+10 | Explain Geometric Projection Visualization
+
+Techniques
+
+K4
+
+CO 5
+
+10M
+
+OR
+
+11
+
+Explain Pixel-Oriented Visualization Techniques |
+
+K4
+
+| cos
+
+10M
+
+Scanned with CamScanner
+

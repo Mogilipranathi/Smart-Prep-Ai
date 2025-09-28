@@ -1,0 +1,43 @@
+/* Change the background color of the login box */
+.login {
+  background-color: #f0f4f8; /* Light blue background */
+}
+
+/* Change the color of the login title */
+.login__title {
+  color: #333; /* Dark text color */
+}
+
+/* Change the background color of the login button */
+.login__button {
+  background-color: #4CAF50; /* Green background for the button */
+  color: white; /* White text color on the button */
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.login__button:hover {
+  background-color: #45a049; /* Darker green when hovered */
+}
+
+/* Change input box color */
+.login__input {
+  background-color: #f5f5f5; /* Light grey input background */
+  color: #333; /* Dark input text color */
+  border: 1px solid #ddd; /* Light grey border */
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Change the checkbox color */
+.login__check-input {
+  background-color: #4CAF50; /* Green checkbox */
+}
+
+/* Change the color of the forgot password link */
+.login__forgot {
+  color: #2196F3; /* Blue color for the forgot password link */
+}
